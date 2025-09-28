@@ -1,7 +1,7 @@
 from fastapi import FastAPI, Depends
 from fastapi.middleware.cors import CORSMiddleware
 from src.core.services.abs_scoping_service import AbsScopingService
-from src.infrastructure.dependency_injection.dependency_injection import (
+from src.infrastructure.config.dependency_injection.dependency_injection import (
     get_scoping_service
 )
 from src.core.schemas.requests.chat_requests import ChatRequest
